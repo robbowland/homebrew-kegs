@@ -2,8 +2,8 @@ class Weaver < Formula
   desc "Coding agents side by side in Rex: pick up whichever thread needs you"
   homepage "https://github.com/robbowland/weaver"
   url "https://github.com/robbowland/weaver.git",
-      tag:      "v0.19.2",
-      revision: "8aa55cda96366db1d0baf954d2cd9078d15dfe4f"
+      tag:      "v0.20.0",
+      revision: "5cd8559ae31d44fec062abd4c0b1d2b7f67677ba"
   license "MIT"
   head "https://github.com/robbowland/weaver.git", branch: "main"
 
