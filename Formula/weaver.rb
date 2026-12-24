@@ -2,8 +2,8 @@ class Weaver < Formula
   desc "Coding agents side by side in Rex: pick up whichever thread needs you"
   homepage "https://github.com/robbowland/weaver"
   url "https://github.com/robbowland/weaver.git",
-      tag:      "v0.20.0",
-      revision: "5cd8559ae31d44fec062abd4c0b1d2b7f67677ba"
+      tag:      "v0.21.0",
+      revision: "0cae3c835927dd56099ac45abe6ac46464830d05"
   license "MIT"
   head "https://github.com/robbowland/weaver.git", branch: "main"
 
@@ -22,8 +22,7 @@ class Weaver < Formula
     <<~EOS
       Run `wvr` in Rex to start weaver. It sets itself up as it starts:
       Claude Code's hooks run it, and it installs its workflow skill for
-      Claude Code and a theme for tuicr, its review panel. A view not signed
-      in yet (GITHUB, LINEAR) shows how, and signs in on one key.
+      Claude Code and a theme for tuicr, its review panel.
       `wvr doctor` says what is set up and what is left; `--fix` does it.
     EOS
   end
