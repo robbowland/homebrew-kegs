@@ -5,8 +5,8 @@ class GhDash < Formula
   homepage "https://github.com/robbowland/gh-dash"
   url "https://github.com/robbowland/gh-dash.git",
       branch: "main",
-      revision: "32671c5d4030186c91e065b3db7ba47b515d361b"
-  version "4.26.1-rb1"
+      revision: "e98f12e745f3fab0d3828dbad5c03f3ddf50dc72"
+  version "4.28.1-rb1"
   license "MIT"
 
   depends_on "go" => :build
