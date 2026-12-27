@@ -3,8 +3,8 @@ class Serie < Formula
   homepage "https://github.com/robbowland/serie"
   url "https://github.com/robbowland/serie.git",
       branch: "master",
-      revision: "7a6df4f01b60338ebba00b0a96688871674f67a8"
-  version "0.5.3-rb4.0.1"
+      revision: "6ce808a807c8e5d928138ac39d3cfc0b38397239"
+  version "0.11.3-rb1"
   license "MIT"
 
   depends_on "rust" => :build
@@ -14,6 +14,6 @@ class Serie < Formula
   end
 
   test do
-    assert_match "serie 0.5.3", shell_output("#{bin}/serie --version")
+    assert_match "serie 0.11.3", shell_output("#{bin}/serie --version")
   end
 end
