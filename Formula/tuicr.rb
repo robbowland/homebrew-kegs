@@ -3,8 +3,8 @@ class Tuicr < Formula
   homepage "https://github.com/robbowland/tuicr"
   url "https://github.com/robbowland/tuicr.git",
       branch:   "rb",
-      revision: "56b0f7902281a508fabfe3ae42e38069fc41784e"
-  version "0.31.0-rb1"
+      revision: "abe091534dd243333c2bdbafe6859fb4aed75689"
+  version "0.31.0-rb2"
   license "MIT"
 
   depends_on "rust" => :build
