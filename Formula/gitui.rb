@@ -3,8 +3,8 @@ class Gitui < Formula
   homepage "https://github.com/robbowland/gitui"
   url "https://github.com/robbowland/gitui.git",
       branch: "master",
-      revision: "aec534d5518c90ea337f2e4b1ed06025dab4e8f3"
-  version "0.27.0-rb6"
+      revision: "e1740696b9f28ea93abb9b5a912e78e48a413806"
+  version "0.28.1-rb1"
   license "MIT"
 
   depends_on "cmake" => :build # for libz-ng-sys
